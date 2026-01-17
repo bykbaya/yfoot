@@ -1,0 +1,2 @@
+match_id,match_date,kick_off,competition,season,home_team,away_team,home_score,away_score,match_status,match_status_360,last_updated,last_updated_360,match_week,competition_stage,stadium,referee,home_managers,away_managers,data_version,shot_fidelity_version,xy_fidelity_version
+3754058,2016-01-02,16:00:00.000,England - Premier League,2015/2016,Leicester City,AFC Bournemouth,0,0,available,processing,2021-10-29T23:44:19.940296,2021-06-12T16:17:31.694,20,Regular Season,King Power Stadium ,Andre Marriner,Claudio Ranieri,Eddie Howe,1.1.0,2,2

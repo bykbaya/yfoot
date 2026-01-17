@@ -1,0 +1,2 @@
+league_id,season_id,game_id,date,home_team_id,away_team_id,home_team,away_team,away_team_code,home_team_code,home_goals,away_goals,home_xg,away_xg,is_result,has_data,url
+1,2020,14091,2020-09-12 19:00:00,81,86,West Ham,Newcastle United,NEW,WHU,0,2,0.861445,1.65911,True,True,https://understat.com/match/14091

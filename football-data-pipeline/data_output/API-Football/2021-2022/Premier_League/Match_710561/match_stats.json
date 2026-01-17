@@ -1,0 +1,70 @@
+{
+  "fixture": {
+    "id": 710561,
+    "referee": "P. Tierney",
+    "timezone": "UTC",
+    "date": "2021-08-14T11:30:00+00:00",
+    "timestamp": 1628940600,
+    "periods": {
+      "first": 1628940600,
+      "second": 1628944200
+    },
+    "venue": {
+      "id": 556,
+      "name": "Old Trafford",
+      "city": "Manchester"
+    },
+    "status": {
+      "long": "Match Finished",
+      "short": "FT",
+      "elapsed": 90,
+      "extra": null
+    }
+  },
+  "league": {
+    "id": 39,
+    "name": "Premier League",
+    "country": "England",
+    "logo": "https://media.api-sports.io/football/leagues/39.png",
+    "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+    "season": 2021,
+    "round": "Regular Season - 1",
+    "standings": true
+  },
+  "teams": {
+    "home": {
+      "id": 33,
+      "name": "Manchester United",
+      "logo": "https://media.api-sports.io/football/teams/33.png",
+      "winner": true
+    },
+    "away": {
+      "id": 63,
+      "name": "Leeds",
+      "logo": "https://media.api-sports.io/football/teams/63.png",
+      "winner": false
+    }
+  },
+  "goals": {
+    "home": 5,
+    "away": 1
+  },
+  "score": {
+    "halftime": {
+      "home": 1,
+      "away": 0
+    },
+    "fulltime": {
+      "home": 5,
+      "away": 1
+    },
+    "extratime": {
+      "home": null,
+      "away": null
+    },
+    "penalty": {
+      "home": null,
+      "away": null
+    }
+  }
+}

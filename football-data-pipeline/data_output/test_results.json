@@ -1,0 +1,19 @@
+{
+  "test_date": "2025-11-06T22:59:47.185379",
+  "results": {
+    "Understat": true,
+    "StatsBomb": true,
+    "Football-Data.org": false,
+    "API-Football": true,
+    "FBref (soccerdata)": true,
+    "FotMob (soccerdata)": false,
+    "ESPN (soccerdata)": true,
+    "Sofascore (soccerdata)": false,
+    "MatchHistory (soccerdata)": true
+  },
+  "summary": {
+    "passed": 6,
+    "total": 9,
+    "success_rate": "66.7%"
+  }
+}

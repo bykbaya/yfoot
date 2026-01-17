@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.5">
+  <diagram name="Page-1" id="MfACseoR4f-jJpDBhClZ">
+    <mxGraphModel dx="3215" dy="1375" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="&lt;b&gt;FactMatchStats&lt;/b&gt;&lt;br/&gt;grain: player x match&lt;br/&gt;measures: goals, assists, shots, xG, xA, passes_completed, tackles_won, interceptions, distance_km, sprints, max_speed_kmh, yellow, red, fitness, fatigue, media_rating, social_sentiment&lt;br/&gt;FK: match_id, player_id, team_id, date_id, competition_id, stadium_id, referee_id" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="710" y="300" width="420" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="&lt;b&gt;FactEvents&lt;/b&gt;&lt;br/&gt;grain: 1 event&lt;br/&gt;measures: minute, second, xG_event, xThreat&lt;br/&gt;FK: event_type_id, match_id, player_id, date_id" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12" vertex="1" parent="1">
+          <mxGeometry x="610" y="560" width="300" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="&lt;b&gt;DimMatch&lt;/b&gt;&lt;br/&gt;match_id (PK)&lt;br/&gt;competition_id, season, date_id&lt;br/&gt;stadium_id, referee_id, phase&lt;br/&gt;attendance, weather, pitch_condition&lt;br/&gt;score_ht, score_ft, team_stats" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="350" width="300" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="&lt;b&gt;DimPlayer&lt;/b&gt;&lt;br/&gt;player_id (PK)&lt;br/&gt;name, nationality, birth_date&lt;br/&gt;height, weight, preferred_foot&lt;br/&gt;current_team_id" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="340" y="120" width="260" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="6" value="&lt;b&gt;DimTeam&lt;/b&gt;&lt;br/&gt;team_id (PK)&lt;br/&gt;team_name, country&lt;br/&gt;budget, market_value" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="&lt;b&gt;DimCompetition&lt;/b&gt;&lt;br/&gt;competition_id (PK)&lt;br/&gt;name, country, tier" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1145" y="40" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="8" value="&lt;b&gt;DimDate&lt;/b&gt;&lt;br/&gt;date_id (PK)&lt;br/&gt;day, month, year, weekday, week, quarter" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="800" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="&lt;b&gt;DimStadium&lt;/b&gt;&lt;br/&gt;stadium_id (PK)&lt;br/&gt;stadium_name, city&lt;br/&gt;capacity, surface" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="170" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="10" value="&lt;b&gt;DimReferee&lt;/b&gt;&lt;br/&gt;referee_id (PK)&lt;br/&gt;name, nationality" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="640" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="&lt;b&gt;DimEventType&lt;/b&gt;&lt;br/&gt;event_type_id (PK)&lt;br/&gt;label" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1">
+          <mxGeometry x="540" y="830" width="200" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="12" value="&lt;b&gt;DimMedia&lt;/b&gt;&lt;br/&gt;media_id (PK)&lt;br/&gt;source, title, content_type&lt;br/&gt;sentiment_category" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="200" y="480" width="260" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="&lt;b&gt;DimSocial&lt;/b&gt;&lt;br/&gt;social_id (PK)&lt;br/&gt;platform, sentiment_category, region" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" vertex="1" parent="1">
+          <mxGeometry x="200" y="640" width="260" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="14" value="match_id" style="endArrow=block;endFill=1;strokeWidth=1.4;rounded=0;" edge="1" source="2" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="player_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="16" value="team_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="6" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="competition_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="7" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="18" value="date_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="stadium_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="9" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="referee_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="2" target="10" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21" value="event_type_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="3" target="11" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="22" value="match_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="3" target="4" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="23" value="player_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="3" target="5" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="24" value="date_id" style="endArrow=block;endFill=1;strokeWidth=1.4;" edge="1" source="3" target="8" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,51 @@
+match,pred,actual,correct
+Leicester City vs Aston Villa,Home Win,Draw,False
+Leicester City vs Ipswich,Home Win,Home Win,True
+Leicester City vs Southampton,Draw,Home Win,False
+Leicester City vs Everton,Draw,Draw,True
+Leicester City vs Manchester United,Away Win,Away Win,True
+Leicester City vs Derby County,Home Win,Home Win,True
+Leicester City vs Newcastle United,Draw,Draw,True
+Leicester City vs Leeds United,Home Win,Home Win,True
+Leicester City vs Charlton Athletic,Home Win,Home Win,True
+Leicester City vs West Ham United,Home Win,Home Win,True
+Leicester City vs Bradford,Away Win,Away Win,True
+Leicester City vs Arsenal,Draw,Draw,True
+Leicester City vs Chelsea,Draw,Home Win,False
+Leicester City vs Sunderland AFC,Home Win,Home Win,True
+Leicester City vs Liverpool,Away Win,Home Win,False
+Leicester City vs Coventry,Away Win,Away Win,True
+Leicester City vs Man City,Away Win,Away Win,True
+Leicester City vs Middlesbrough FC,Home Win,Away Win,False
+Leicester City vs Tottenham Hotspur,Home Win,Home Win,True
+Leicester City vs Bolton Wanderers,Home Win,Away Win,False
+Leicester City vs Ipswich,Away Win,Draw,False
+Leicester City vs Middlesbrough FC,Home Win,Away Win,False
+Leicester City vs Fulham FC,Draw,Draw,True
+Leicester City vs Liverpool,Away Win,Away Win,True
+Leicester City vs Sunderland AFC,Home Win,Home Win,True
+Leicester City vs Everton,Away Win,Draw,False
+Leicester City vs Southampton,Home Win,Away Win,False
+Leicester City vs West Ham United,Away Win,Draw,False
+Leicester City vs Newcastle United,Away Win,Draw,False
+Leicester City vs Arsenal,Away Win,Away Win,True
+Leicester City vs Chelsea,Away Win,Away Win,True
+Leicester City vs Derby County,Draw,Away Win,False
+Leicester City vs Charlton Athletic,Home Win,Draw,False
+Leicester City vs Leeds United,Away Win,Away Win,True
+Leicester City vs Blackburn Rovers,Home Win,Home Win,True
+Leicester City vs Manchester United,Away Win,Away Win,True
+Leicester City vs Aston Villa,Away Win,Draw,False
+Leicester City vs Tottenham Hotspur,Home Win,Home Win,True
+Leicester City vs Southampton,Draw,Draw,True
+Leicester City vs Middlesbrough FC,Home Win,Draw,False
+Leicester City vs Leeds United,Home Win,Home Win,True
+Leicester City vs Manchester United,Away Win,Away Win,True
+Leicester City vs Tottenham Hotspur,Home Win,Away Win,False
+Leicester City vs Blackburn Rovers,Home Win,Home Win,True
+Leicester City vs Charlton Athletic,Home Win,Draw,False
+Leicester City vs Arsenal,Away Win,Draw,False
+Leicester City vs Birmingham City,Home Win,Away Win,False
+Leicester City vs Newcastle United,Away Win,Draw,False
+Leicester City vs Chelsea,Away Win,Away Win,True
+Leicester City vs Aston Villa,Away Win,Away Win,True

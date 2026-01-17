@@ -1,0 +1,70 @@
+{
+  "fixture": {
+    "id": 710565,
+    "referee": "M. Dean",
+    "timezone": "UTC",
+    "date": "2021-08-14T14:00:00+00:00",
+    "timestamp": 1628949600,
+    "periods": {
+      "first": 1628949600,
+      "second": 1628953200
+    },
+    "venue": {
+      "id": 596,
+      "name": "Vicarage Road",
+      "city": "Watford"
+    },
+    "status": {
+      "long": "Match Finished",
+      "short": "FT",
+      "elapsed": 90,
+      "extra": null
+    }
+  },
+  "league": {
+    "id": 39,
+    "name": "Premier League",
+    "country": "England",
+    "logo": "https://media.api-sports.io/football/leagues/39.png",
+    "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+    "season": 2021,
+    "round": "Regular Season - 1",
+    "standings": true
+  },
+  "teams": {
+    "home": {
+      "id": 38,
+      "name": "Watford",
+      "logo": "https://media.api-sports.io/football/teams/38.png",
+      "winner": true
+    },
+    "away": {
+      "id": 66,
+      "name": "Aston Villa",
+      "logo": "https://media.api-sports.io/football/teams/66.png",
+      "winner": false
+    }
+  },
+  "goals": {
+    "home": 3,
+    "away": 2
+  },
+  "score": {
+    "halftime": {
+      "home": 2,
+      "away": 0
+    },
+    "fulltime": {
+      "home": 3,
+      "away": 2
+    },
+    "extratime": {
+      "home": null,
+      "away": null
+    },
+    "penalty": {
+      "home": null,
+      "away": null
+    }
+  }
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Data Warehouse | Architecture de Données Élite</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="FOOTBALL DATA WAREHOUSE">FOOTBALL DATA WAREHOUSE</h1>
+            <p class="subtitle">L'Architecture de Données Ultime pour l'Analyse Sportive</p>
+            <div class="cta-container">
+                <a href="#features" class="btn btn-primary">Explorer l'Architecture</a>
+                <a href="#api" class="btn btn-secondary">Tester l'API</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="football-field">
+                <div class="center-circle"></div>
+                <div class="ball"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="stats" class="stats-ticker">
+        <div class="ticker-wrap">
+            <div class="ticker-item">MATCHS: <span class="counter" data-target="230557">0</span></div>
+            <div class="ticker-item">ÉQUIPES: <span class="counter" data-target="1217">0</span></div>
+            <div class="ticker-item">SAISONS: <span class="counter" data-target="25">0</span></div>
+            <div class="ticker-item">COMPÉTITIONS: <span class="counter" data-target="40">0</span></div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <h2 class="section-title">Une Pipeline de Données <span class="highlight">Révolutionnaire</span></h2>
+        
+        <div class="feature-grid">
+            <div class="feature-card glass">
+                <div class="icon">⚙️</div>
+                <h3>Ingestion Brute</h3>
+                <p>Collecte automatisée de données depuis multiples sources (CSV, Scraping FBref/Understat) vers une couche Raw performante.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="icon">💎</div>
+                <h3>Transformation Silver</h3>
+                <p>Nettoyage intelligent, normalisation des noms d'équipes ("Man Utd" → "Manchester United") et génération d'IDs uniques.</p>
+            </div>
+            <div class="feature-card glass">
+                <div class="icon">🏆</div>
+                <h3>Marts Gold</h3>
+                <p>Modélisation en Étoile (Star Schema) optimisée pour l'analyse ML. Vues prêtes à l'emploi pour la Premier League et les prédictions.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="architecture" class="architecture">
+        <div class="arch-content">
+            <h2>Architecture Star Schema</h2>
+            <p>Une structure robuste conçue pour la performance et la scalabilité.</p>
+            <ul class="tech-list">
+                <li>DuckDB (OLAP Rapide)</li>
+                <li>Python ETL</li>
+                <li>Normalisation Automatique</li>
+            </ul>
+        </div>
+        <div class="arch-visual">
+            <!-- CSS Representation of Star Schema -->
+            <div class="star-schema-viz">
+                <div class="node center-node">FactMatch</div>
+                <div class="node orbit-node n1">DimTeam</div>
+                <div class="node orbit-node n2">DimDate</div>
+                <div class="node orbit-node n3">DimComp</div>
+                <div class="node orbit-node n4">Stats</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="api" class="api-section">
+        <h2>Accès API Instantané</h2>
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="terminal-body">
+                <p class="command">> python match_api.py search "Chelsea" 20</p>
+                <p class="output">[3a8e...] 2025-05-25 | Nott'm Forest vs Chelsea (0-1)</p>
+                <p class="output">[3a83...] 2025-05-16 | Chelsea vs Man Utd (1-0)</p>
+                <p class="command">> python match_api.py get 3a8e...</p>
+                <p class="output success">Match Found: Chelsea (Away) - 1 Goal, 12 Shots</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Football Data Warehouse Project. Propulsé par DuckDB & Python.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

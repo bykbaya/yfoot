@@ -1,0 +1,26 @@
+graph TD
+    subgraph Dimensions
+        D1[DimDate]
+        D2[DimCompetition]
+        D3[DimTeam]
+        D4[DimStadium]
+        D5[DimWeather]
+    end
+
+    subgraph "Fact Table (Centre)"
+        F1[FactMatch & Stats]
+    end
+
+    %% Star Schema Connections
+    F1 -->|Quand?| D1
+    F1 -->|Quoi?| D2
+    F1 -->|Qui?| D3
+    F1 -->|Où?| D4
+    F1 -->|Conditions?| D5
+
+    %% Styling
+    classDef dim fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
+    classDef fact fill:#fff8e1,stroke:#ff6f00,stroke-width:4px;
+
+    class D1,D2,D3,D4,D5 dim;
+    class F1 fact;

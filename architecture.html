@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture Data Warehouse - YFoot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent: #3b82f6;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 1.5rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            color: var(--text-secondary);
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .diagram-container {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            margin-bottom: 4rem;
+            overflow-x: auto;
+            text-align: center;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .metric-card {
+            background: var(--card-bg);
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.2s;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent);
+        }
+
+        .metric-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .metric-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .metric-desc {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .formula {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 0.5rem;
+            border-radius: 6px;
+            font-family: monospace;
+            margin-top: 1rem;
+            color: var(--accent);
+            font-size: 0.85rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.25rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .badge-prod {
+            background: rgba(16, 185, 129, 0.2);
+            color: #10b981;
+            border: 1px solid rgba(16, 185, 129, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-secondary);
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">YFoot Data Warehouse</div>
+        <nav>
+            <a href="index.html"
+                style="color: var(--text-primary); text-decoration: none; margin-left: 2rem;">Accueil</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="hero">
+            <h1>Architecture Unifiée</h1>
+            <p>Modélisation en étoile (Star Schema) intégrant les dimensions spatio-temporelles et climatiques pour une
+                analyse prédictive de pointe.</p>
+        </div>
+
+        <div class="diagram-container">
+            <h2 style="margin-bottom: 2rem;">Schéma en Étoile (Star Schema)</h2>
+            <div class="mermaid">
+                graph TD
+                subgraph Dimensions
+                D1[DimDate]
+                D2[DimCompetition]
+                D3[DimTeam]
+                D4[DimStadium]
+                D5[DimWeather]
+                end
+
+                subgraph "Fact Table (Centre)"
+                F1[FactMatch & Stats]
+                end
+
+                %% Star Schema Connections
+                F1 -->|Quand?| D1
+                F1 -->|Quoi?| D2
+                F1 -->|Qui?| D3
+                F1 -->|Où?| D4
+                F1 -->|Conditions?| D5
+
+                %% Styling
+                classDef dim fill:#e1f5fe,stroke:#01579b,stroke-width:2px,color:#000;
+                classDef fact fill:#fff8e1,stroke:#ff6f00,stroke-width:4px,color:#000;
+
+                class D1,D2,D3,D4,D5 dim;
+                class F1 fact;
+            </div>
+        </div>
+
+        <div style="margin-bottom: 4rem;">
+            <h2 style="margin-bottom: 1.5rem;">Détails Techniques des Composants</h2>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                <div>
+                    <h3 style="color: var(--accent);">1. Table de Faits (FactMatch)</h3>
+                    <p style="color: var(--text-secondary);">
+                        Le cœur du système. Chaque ligne représente un événement "Match" unique. Elle contient les
+                        métriques quantitatives (Scores, xG, Tirs, Corners) et les clés étrangères vers les dimensions.
+                        C'est ici que l'on mesure la performance.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="color: var(--accent);">2. DimStadium (Spatiale)</h3>
+                    <p style="color: var(--text-secondary);">
+                        Référentiel géographique précis. Contient les coordonnées GPS (Lat/Lon), la capacité officielle
+                        et la ville. Permet de calculer les distances de voyage exactes (Formule Haversine) et d'évaluer
+                        l'impact de la foule (Capacité).
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="color: var(--accent);">3. DimWeather (Climatique)</h3>
+                    <p style="color: var(--text-secondary);">
+                        Données météorologiques historiques réelles synchronisées par lieu et date. Inclut la
+                        température, les précipitations (mm) et la vitesse du vent. Essentiel pour analyser l'impact des
+                        conditions extrêmes sur le style de jeu.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 style="color: var(--accent);">4. DimTeam & DimCompetition</h3>
+                    <p style="color: var(--text-secondary);">
+                        Référentiels normalisés. <code>DimTeam</code> gère l'identité unique des clubs (fusionnant les
+                        variantes de noms comme "Man Utd" et "Manchester United"). <code>DimCompetition</code> structure
+                        les ligues et championnats.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 4rem;">
+            <h2 style="margin-bottom: 1.5rem;">Modèle de Données Détaillé (ERD)</h2>
+            <div class="diagram-container">
+                <div class="mermaid">
+                    erDiagram
+                    FactMatch {
+                    string match_id PK
+                    int date_id FK
+                    string home_team_id FK
+                    string away_team_id FK
+                    string stadium_id FK
+                    int home_score
+                    int away_score
+                    float home_xg
+                    float away_xg
+                    }
+
+                    FactAdvancedFeatures {
+                    string match_id PK
+                    float travel_distance_km
+                    int home_rest_days
+                    int away_rest_days
+                    float away_fatigue_index
+                    float home_fortress_index
+                    boolean is_raining
+                    boolean weather_impact_alert
+                    }
+
+                    DimStadium {
+                    string stadium_id PK
+                    string name
+                    string city
+                    float latitude
+                    float longitude
+                    int capacity
+                    }
+
+                    DimWeather {
+                    int date_id FK
+                    string stadium_id FK
+                    float temperature_c
+                    float precipitation_mm
+                    float wind_speed_kmh
+                    string condition
+                    }
+
+                    DimTeam {
+                    string team_id PK
+                    string team_name
+                    string original_name
+                    }
+
+                    DimCompetition {
+                    string competition_id PK
+                    string name
+                    string country
+                    }
+
+                    FactMatch ||--|| FactAdvancedFeatures : "has_metrics"
+                    FactMatch }|..|| DimStadium : "played_at"
+                    FactMatch }|..|| DimTeam : "home_team"
+                    FactMatch }|..|| DimTeam : "away_team"
+                    FactMatch }|..|| DimCompetition : "part_of"
+                    DimWeather }|..|| DimStadium : "observed_at"
+                </div>
+            </div>
+        </div>
+
+        <h2 style="margin-bottom: 2rem;">Métriques Avancées (Production)</h2>
+        <div class="metrics-grid">
+            <div class="metric-card">
+                <span class="badge badge-prod">Production</span>
+                <div class="metric-icon">✈️</div>
+                <div class="metric-title">Fatigue Index</div>
+                <div class="metric-desc">Mesure l'impact combiné du manque de repos et de la distance de voyage
+                    (Haversine).</div>
+                <div class="formula">Index = (1 / ln(RestDays + 1)) * (1 + Dist/500)</div>
+            </div>
+
+            <div class="metric-card">
+                <span class="badge badge-prod">Production</span>
+                <div class="metric-icon">🏰</div>
+                <div class="metric-title">Home Fortress</div>
+                <div class="metric-desc">Quantifie l'avantage du terrain pondéré par la capacité du stade (pression
+                    sociale).</div>
+                <div class="formula">Score = (PointsHomeLast20 / 60) * ln(Capacity)</div>
+            </div>
+
+            <div class="metric-card">
+                <span class="badge badge-prod">Production</span>
+                <div class="metric-icon">🌧️</div>
+                <div class="metric-title">Weather Impact</div>
+                <div class="metric-desc">Détecte les conditions défavorables aux équipes de possession (Pluie + Froid).
+                </div>
+                <div class="formula">IF Precip > 3mm AND Style='Possession' THEN Malus</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Généré par YFoot Data Pipeline • 2025</p>
+    </footer>
+
+    <script>
+        mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+    </script>
+</body>
+
+</html>

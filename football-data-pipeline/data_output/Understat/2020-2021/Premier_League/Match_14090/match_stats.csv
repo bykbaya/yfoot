@@ -1,0 +1,2 @@
+league_id,season_id,game_id,date,home_team_id,away_team_id,home_team,away_team,away_team_code,home_team_code,home_goals,away_goals,home_xg,away_xg,is_result,has_data,url
+1,2020,14090,2020-09-12 16:30:00,87,245,Liverpool,Leeds,LED,LIV,4,3,3.15412,0.269813,True,True,https://understat.com/match/14090

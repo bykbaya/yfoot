@@ -1,0 +1,70 @@
+{
+  "fixture": {
+    "id": 710559,
+    "referee": "A. Madley",
+    "timezone": "UTC",
+    "date": "2021-08-14T14:00:00+00:00",
+    "timestamp": 1628949600,
+    "periods": {
+      "first": 1628949600,
+      "second": 1628953200
+    },
+    "venue": {
+      "id": 8560,
+      "name": "Goodison Park",
+      "city": "Liverpool"
+    },
+    "status": {
+      "long": "Match Finished",
+      "short": "FT",
+      "elapsed": 90,
+      "extra": null
+    }
+  },
+  "league": {
+    "id": 39,
+    "name": "Premier League",
+    "country": "England",
+    "logo": "https://media.api-sports.io/football/leagues/39.png",
+    "flag": "https://media.api-sports.io/flags/gb-eng.svg",
+    "season": 2021,
+    "round": "Regular Season - 1",
+    "standings": true
+  },
+  "teams": {
+    "home": {
+      "id": 45,
+      "name": "Everton",
+      "logo": "https://media.api-sports.io/football/teams/45.png",
+      "winner": true
+    },
+    "away": {
+      "id": 41,
+      "name": "Southampton",
+      "logo": "https://media.api-sports.io/football/teams/41.png",
+      "winner": false
+    }
+  },
+  "goals": {
+    "home": 3,
+    "away": 1
+  },
+  "score": {
+    "halftime": {
+      "home": 0,
+      "away": 1
+    },
+    "fulltime": {
+      "home": 3,
+      "away": 1
+    },
+    "extratime": {
+      "home": null,
+      "away": null
+    },
+    "penalty": {
+      "home": null,
+      "away": null
+    }
+  }
+}

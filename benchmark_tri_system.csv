@@ -1,0 +1,501 @@
+match,actual,A_Advanced,B_Elo,C_GDI_Physio,correct_A,correct_B,correct_C
+Newcastle United vs Blackpool,Away Win,Home Win,Draw,Away Win,False,False,True
+Aston Villa vs Tottenham Hotspur,Draw,Draw,Draw,Away Win,True,True,False
+Blackburn Rovers vs Portsmouth FC,Away Win,Home Win,Draw,Home Win,False,False,False
+Wolverhampton Wanderers vs Burnley,Home Win,Draw,Draw,Draw,False,False,False
+Liverpool vs Aston Villa,Home Win,Home Win,Draw,Draw,True,False,False
+Birmingham City vs Bolton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Tottenham Hotspur vs Newcastle United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Hull City vs West Bromwich Albion,Draw,Home Win,Draw,Away Win,False,True,False
+Southampton vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Aston Villa vs West Ham United,Home Win,Home Win,Draw,Draw,True,False,False
+Wolverhampton Wanderers vs Wigan Athletic,Away Win,Home Win,Draw,Away Win,False,False,True
+Sunderland AFC vs Swansea City,Draw,Away Win,Draw,Away Win,False,True,False
+Man City vs Stoke City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Liverpool vs Fulham FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Tottenham Hotspur vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Crystal Palace vs Wolverhampton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Arsenal vs Aston Villa,Home Win,Home Win,Home Win,Home Win,True,True,True
+Tottenham Hotspur vs Stoke City,Draw,Home Win,Draw,Home Win,False,True,False
+Southampton vs Charlton Athletic,Draw,Home Win,Draw,Home Win,False,True,False
+Chelsea vs West Ham United,Draw,Home Win,Draw,Home Win,False,True,False
+Tottenham Hotspur vs Aston Villa,Away Win,Home Win,Draw,Away Win,False,False,True
+Fulham FC vs West Bromwich Albion,Home Win,Home Win,Draw,Away Win,True,False,False
+Manchester United vs Norwich City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Man City vs West Ham United,Home Win,Home Win,Home Win,Home Win,True,True,True
+West Bromwich Albion vs Leicester City,Away Win,Home Win,Home Win,Draw,False,False,False
+Queens Park Rangers vs Burnley,Home Win,Home Win,Draw,Home Win,True,False,True
+Chelsea vs Luton,Home Win,Home Win,Home Win,Home Win,True,True,True
+Leeds United vs Watford FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Blackburn Rovers vs Tottenham Hotspur,Home Win,Home Win,Draw,Draw,True,False,False
+Newcastle United vs Wolverhampton Wanderers,Away Win,Home Win,Draw,Home Win,False,False,False
+Derby County vs Bolton Wanderers,Home Win,Home Win,Draw,Draw,True,False,False
+Southampton vs Sunderland AFC,Draw,Away Win,Draw,Away Win,False,True,False
+Tottenham Hotspur vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Tottenham Hotspur vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Bolton Wanderers vs Arsenal,Home Win,Away Win,Home Win,Draw,False,True,False
+Brighton & Hove Albion vs Tottenham Hotspur,Home Win,Away Win,Home Win,Draw,False,True,False
+Crystal Palace vs Arsenal,Draw,Away Win,Home Win,Draw,False,False,True
+Everton vs Middlesbrough FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Norwich City vs Aston Villa,Away Win,Home Win,Draw,Home Win,False,False,False
+Stoke City vs Liverpool,Draw,Away Win,Home Win,Away Win,False,False,False
+Tottenham Hotspur vs Southampton,Home Win,Home Win,Draw,Away Win,True,False,False
+Manchester United vs Bolton Wanderers,Away Win,Home Win,Home Win,Home Win,False,False,False
+Newcastle United vs Blackburn Rovers,Away Win,Draw,Draw,Away Win,False,False,True
+Manchester United vs Bolton Wanderers,Home Win,Home Win,Home Win,Away Win,True,True,False
+Birmingham City vs Middlesbrough FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Middlesbrough FC vs Sunderland AFC,Home Win,Home Win,Draw,Away Win,True,False,False
+West Ham United vs Southampton,Away Win,Home Win,Draw,Away Win,False,False,True
+Arsenal vs Chelsea,Away Win,Home Win,Draw,Away Win,False,False,True
+Leicester City vs Tottenham Hotspur,Home Win,Home Win,Draw,Draw,True,False,False
+Tottenham Hotspur vs Aston Villa,Home Win,Home Win,Draw,Away Win,True,False,False
+Ipswich vs Manchester United,Draw,Draw,Home Win,Away Win,True,False,False
+Norwich City vs Everton,Home Win,Home Win,Draw,Draw,True,False,False
+Wolverhampton Wanderers vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+West Ham United vs Middlesbrough FC,Draw,Home Win,Draw,Home Win,False,True,False
+Swansea City vs Tottenham Hotspur,Away Win,Away Win,Home Win,Away Win,True,False,True
+Sunderland AFC vs Manchester United,Away Win,Away Win,Home Win,Away Win,True,False,True
+Crystal Palace vs Burnley,Draw,Home Win,Draw,Draw,False,True,True
+Charlton Athletic vs Middlesbrough FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Bolton Wanderers vs Stoke City,Home Win,Home Win,Draw,Away Win,True,False,False
+AFC Bournemouth vs Swansea City,Home Win,Home Win,Draw,Home Win,True,False,True
+Liverpool vs West Ham United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Southampton vs West Bromwich Albion,Home Win,Home Win,Draw,Home Win,True,False,True
+Liverpool vs Swansea City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Everton vs Burnley,Home Win,Home Win,Draw,Home Win,True,False,True
+Arsenal vs Chelsea,Draw,Home Win,Draw,Home Win,False,True,False
+Arsenal vs Aston Villa,Away Win,Home Win,Draw,Home Win,False,False,False
+West Ham United vs Middlesbrough FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Chelsea vs Southampton,Draw,Home Win,Draw,Home Win,False,True,False
+Manchester United vs Sunderland AFC,Draw,Home Win,Home Win,Home Win,False,False,False
+Tottenham Hotspur vs Southampton,Away Win,Home Win,Draw,Home Win,False,False,False
+Manchester United vs Burnley,Draw,Home Win,Draw,Home Win,False,True,False
+Everton vs West Ham United,Home Win,Home Win,Draw,Home Win,True,False,True
+Blackburn Rovers vs Birmingham City,Home Win,Home Win,Draw,Home Win,True,False,True
+Charlton Athletic vs Portsmouth FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Man City vs Brentford,Home Win,Home Win,Home Win,Home Win,True,True,True
+Man City vs Brighton & Hove Albion,Home Win,Home Win,Home Win,Home Win,True,True,True
+Leeds United vs West Ham United,Away Win,Home Win,Draw,Home Win,False,False,False
+Hull City vs Man City,Away Win,Away Win,Home Win,Away Win,True,False,True
+Manchester United vs Blackburn Rovers,Away Win,Home Win,Home Win,Home Win,False,False,False
+Brighton & Hove Albion vs Crystal Palace,Home Win,Home Win,Draw,Draw,True,False,False
+Aston Villa vs Birmingham City,Home Win,Home Win,Draw,Home Win,True,False,True
+AFC Bournemouth vs Brighton & Hove Albion,Away Win,Away Win,Home Win,Away Win,True,False,True
+Nottingham Forest vs AFC Bournemouth,Draw,Home Win,Draw,Away Win,False,True,False
+Liverpool vs Man City,Away Win,Home Win,Home Win,Draw,False,False,False
+Aston Villa vs Chelsea,Away Win,Away Win,Home Win,Home Win,True,False,False
+Watford FC vs West Bromwich Albion,Home Win,Home Win,Draw,Home Win,True,False,True
+Charlton Athletic vs Fulham FC,Home Win,Home Win,Draw,Draw,True,False,False
+Arsenal vs Fulham FC,Draw,Home Win,Home Win,Draw,False,False,True
+Arsenal vs Manchester United,Home Win,Home Win,Draw,Away Win,True,False,False
+Arsenal vs Chelsea,Away Win,Home Win,Draw,Away Win,False,False,True
+Sunderland AFC vs Bolton Wanderers,Away Win,Home Win,Draw,Home Win,False,False,False
+Stoke City vs Liverpool,Home Win,Home Win,Home Win,Away Win,True,True,False
+Arsenal vs Birmingham City,Home Win,Home Win,Home Win,Away Win,True,True,False
+Hull City vs Liverpool,Home Win,Away Win,Home Win,Away Win,False,True,False
+West Ham United vs Chelsea,Draw,Home Win,Draw,Away Win,False,True,False
+Chelsea vs Hull City,Draw,Home Win,Home Win,Home Win,False,False,False
+Derby County vs Reading FC,Away Win,Home Win,Home Win,Home Win,False,False,False
+West Ham United vs West Bromwich Albion,Home Win,Home Win,Draw,Draw,True,False,False
+Fulham FC vs Swansea City,Away Win,Away Win,Draw,Away Win,True,False,True
+Aston Villa vs Chelsea,Home Win,Away Win,Home Win,Home Win,False,True,True
+Leicester City vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Blackburn Rovers vs Fulham FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Manchester United vs Charlton Athletic,Home Win,Home Win,Home Win,Home Win,True,True,True
+Middlesbrough FC vs Arsenal,Draw,Away Win,Home Win,Away Win,False,False,False
+Crystal Palace vs Everton,Away Win,Home Win,Draw,Away Win,False,False,True
+Cardiff City vs Chelsea,Away Win,Away Win,Home Win,Away Win,True,False,True
+Sunderland AFC vs Newcastle United,Draw,Away Win,Draw,Away Win,False,True,False
+Blackpool vs Wigan Athletic,Away Win,Draw,Draw,Away Win,False,False,True
+Everton vs Tottenham Hotspur,Draw,Away Win,Home Win,Away Win,False,False,False
+Watford FC vs Crystal Palace,Draw,Home Win,Draw,Draw,False,True,True
+Cardiff City vs Arsenal,Away Win,Away Win,Home Win,Draw,True,False,False
+Bolton Wanderers vs Middlesbrough FC,Draw,Home Win,Draw,Away Win,False,True,False
+Bolton Wanderers vs Newcastle United,Home Win,Home Win,Home Win,Away Win,True,True,False
+Blackburn Rovers vs Wigan Athletic,Draw,Home Win,Draw,Away Win,False,True,False
+Tottenham Hotspur vs Man City,Home Win,Home Win,Draw,Away Win,True,False,False
+Southampton vs Leicester City,Away Win,Home Win,Draw,Draw,False,False,False
+Wolverhampton Wanderers vs Burnley,Away Win,Home Win,Draw,Away Win,False,False,True
+Aston Villa vs Sunderland AFC,Away Win,Home Win,Home Win,Home Win,False,False,False
+Wigan Athletic vs Arsenal,Away Win,Away Win,Home Win,Draw,True,False,False
+Chelsea vs Everton,Draw,Home Win,Home Win,Home Win,False,False,False
+Man City vs Southampton,Home Win,Home Win,Home Win,Home Win,True,True,True
+Liverpool vs Manchester United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Manchester United vs Tottenham Hotspur,Away Win,Away Win,Draw,Away Win,True,False,True
+Everton vs Wolverhampton Wanderers,Away Win,Home Win,Draw,Home Win,False,False,False
+West Ham United vs Tottenham Hotspur,Away Win,Away Win,Draw,Away Win,True,False,True
+West Ham United vs Hull City,Home Win,Home Win,Draw,Away Win,True,False,False
+Burnley vs Luton,Draw,Home Win,Draw,Away Win,False,True,False
+Arsenal vs Wolverhampton Wanderers,Home Win,Home Win,Home Win,Home Win,True,True,True
+Portsmouth FC vs Newcastle United,Draw,Away Win,Home Win,Away Win,False,False,False
+West Ham United vs Nottingham Forest,Home Win,Home Win,Draw,Home Win,True,False,True
+Leicester City vs Aston Villa,Away Win,Away Win,Draw,Away Win,True,False,True
+Manchester United vs Burnley,Away Win,Home Win,Home Win,Home Win,False,False,False
+Chelsea vs Brentford,Away Win,Home Win,Draw,Away Win,False,False,True
+Manchester United vs Crystal Palace,Home Win,Home Win,Draw,Away Win,True,False,False
+Man City vs Everton,Draw,Away Win,Draw,Away Win,False,True,False
+Crystal Palace vs Liverpool,Away Win,Home Win,Draw,Draw,False,False,False
+Portsmouth FC vs Leicester City,Away Win,Home Win,Draw,Home Win,False,False,False
+West Ham United vs Sunderland AFC,Home Win,Home Win,Draw,Home Win,True,False,True
+Swansea City vs West Bromwich Albion,Away Win,Home Win,Draw,Draw,False,False,False
+Sunderland AFC vs Bolton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+AFC Bournemouth vs Crystal Palace,Away Win,Home Win,Draw,Away Win,False,False,True
+Wolverhampton Wanderers vs Brentford,Draw,Away Win,Draw,Away Win,False,True,False
+Manchester United vs Tottenham Hotspur,Home Win,Home Win,Draw,Home Win,True,False,True
+Stoke City vs Man City,Draw,Away Win,Home Win,Away Win,False,False,False
+Liverpool vs Arsenal,Draw,Away Win,Draw,Away Win,False,True,False
+Chelsea vs Tottenham Hotspur,Home Win,Home Win,Draw,Home Win,True,False,True
+Newcastle United vs West Bromwich Albion,Home Win,Home Win,Draw,Home Win,True,False,True
+Chelsea vs Man City,Home Win,Home Win,Home Win,Away Win,True,True,False
+Chelsea vs Derby County,Home Win,Home Win,Home Win,Home Win,True,True,True
+Wigan Athletic vs Chelsea,Away Win,Away Win,Home Win,Away Win,True,False,True
+Chelsea vs Arsenal,Draw,Home Win,Draw,Home Win,False,True,False
+Watford FC vs Everton,Home Win,Home Win,Draw,Home Win,True,False,True
+Everton vs Chelsea,Home Win,Home Win,Home Win,Away Win,True,True,False
+Chelsea vs West Bromwich Albion,Home Win,Home Win,Home Win,Home Win,True,True,True
+Man City vs Fulham FC,Draw,Home Win,Draw,Home Win,False,True,False
+Derby County vs Leeds United,Draw,Draw,Home Win,Away Win,True,False,False
+West Ham United vs Chelsea,Away Win,Home Win,Draw,Away Win,False,False,True
+Sunderland AFC vs Liverpool,Draw,Draw,Draw,Away Win,True,True,False
+Middlesbrough FC vs Everton,Away Win,Away Win,Draw,Home Win,True,False,False
+Swansea City vs Liverpool,Home Win,Draw,Home Win,Away Win,False,True,False
+Crystal Palace vs Newcastle United,Draw,Home Win,Draw,Home Win,False,True,False
+Norwich City vs Man City,Away Win,Away Win,Home Win,Away Win,True,False,True
+Watford FC vs Man City,Away Win,Away Win,Home Win,Away Win,True,False,True
+Chelsea vs Newcastle United,Home Win,Home Win,Draw,Draw,True,False,False
+Arsenal vs Tottenham Hotspur,Home Win,Home Win,Draw,Home Win,True,False,True
+Middlesbrough FC vs Everton,Home Win,Draw,Draw,Away Win,False,False,False
+Brighton & Hove Albion vs West Ham United,Home Win,Home Win,Draw,Home Win,True,False,True
+Southampton vs Manchester United,Away Win,Home Win,Draw,Away Win,False,False,True
+Arsenal vs Charlton Athletic,Home Win,Home Win,Home Win,Home Win,True,True,True
+West Ham United vs Southampton,Home Win,Home Win,Draw,Home Win,True,False,True
+Tottenham Hotspur vs Cardiff City,Home Win,Home Win,Home Win,Draw,True,True,False
+Fulham FC vs Stoke City,Home Win,Home Win,Draw,Draw,True,False,False
+Liverpool vs Man City,Home Win,Home Win,Draw,Home Win,True,False,True
+West Ham United vs AFC Bournemouth,Draw,Home Win,Draw,Away Win,False,True,False
+Derby County vs Middlesbrough FC,Draw,Draw,Draw,Away Win,True,True,False
+Aston Villa vs Manchester United,Draw,Away Win,Home Win,Home Win,False,False,False
+Everton vs Wigan Athletic,Home Win,Home Win,Draw,Away Win,True,False,False
+Fulham FC vs Blackpool,Home Win,Home Win,Draw,Home Win,True,False,True
+Derby County vs Bradford,Home Win,Home Win,Draw,Away Win,True,False,False
+Queens Park Rangers vs Fulham FC,Away Win,Home Win,Draw,Home Win,False,False,False
+Stoke City vs Manchester United,Away Win,Away Win,Home Win,Draw,True,False,False
+Newcastle United vs Everton,Home Win,Home Win,Draw,Away Win,True,False,False
+Sunderland AFC vs West Ham United,Draw,Away Win,Draw,Away Win,False,True,False
+Liverpool vs Bolton Wanderers,Draw,Home Win,Home Win,Home Win,False,False,False
+Arsenal vs Wolverhampton Wanderers,Home Win,Home Win,Home Win,Home Win,True,True,True
+Sunderland AFC vs Aston Villa,Away Win,Away Win,Draw,Away Win,True,False,True
+Southampton vs Everton,Home Win,Home Win,Draw,Away Win,True,False,False
+Stoke City vs Leicester City,Draw,Home Win,Draw,Away Win,False,True,False
+Liverpool vs Manchester United,Away Win,Home Win,Draw,Away Win,False,False,True
+Coventry vs Chelsea,Draw,Away Win,Home Win,Away Win,False,False,False
+West Ham United vs Everton,Away Win,Home Win,Draw,Away Win,False,False,True
+Southampton vs Fulham FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Stoke City vs Manchester United,Away Win,Away Win,Home Win,Away Win,True,False,True
+West Ham United vs Wigan Athletic,Draw,Home Win,Draw,Away Win,False,True,False
+Brentford vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Newcastle United vs Southampton,Draw,Home Win,Draw,Draw,False,True,True
+Leeds United vs Tottenham Hotspur,Home Win,Home Win,Draw,Away Win,True,False,False
+Middlesbrough FC vs Hull City,Home Win,Home Win,Draw,Away Win,True,False,False
+Newcastle United vs Derby County,Home Win,Home Win,Draw,Away Win,True,False,False
+Manchester United vs Aston Villa,Home Win,Home Win,Home Win,Draw,True,True,False
+Tottenham Hotspur vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Tottenham Hotspur vs Everton,Draw,Home Win,Draw,Draw,False,True,True
+Norwich City vs Aston Villa,Away Win,Home Win,Draw,Away Win,False,False,True
+Everton vs Newcastle United,Draw,Home Win,Draw,Away Win,False,True,False
+Newcastle United vs West Bromwich Albion,Away Win,Home Win,Draw,Away Win,False,False,True
+Manchester United vs Man City,Away Win,Away Win,Draw,Away Win,True,False,True
+Everton vs Tottenham Hotspur,Draw,Home Win,Draw,Home Win,False,True,False
+Norwich City vs Aston Villa,Away Win,Away Win,Draw,Away Win,True,False,True
+Burnley vs West Bromwich Albion,Draw,Home Win,Draw,Away Win,False,True,False
+Hull City vs Leicester City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Arsenal vs Newcastle United,Home Win,Home Win,Home Win,Draw,True,True,False
+Tottenham Hotspur vs Hull City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Fulham FC vs Bolton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Newcastle United vs Fulham FC,Away Win,Home Win,Draw,Home Win,False,False,False
+Brighton & Hove Albion vs Everton,Home Win,Home Win,Draw,Away Win,True,False,False
+Chelsea vs Aston Villa,Home Win,Home Win,Home Win,Home Win,True,True,True
+Everton vs Bolton Wanderers,Home Win,Home Win,Draw,Home Win,True,False,True
+Blackburn Rovers vs Everton,Away Win,Away Win,Draw,Away Win,True,False,True
+Sheffield United vs Brighton & Hove Albion,Home Win,Home Win,Draw,Away Win,True,False,False
+Charlton Athletic vs Everton,Away Win,Away Win,Draw,Draw,True,False,False
+Man City vs Bolton Wanderers,Away Win,Home Win,Draw,Home Win,False,False,False
+Arsenal vs Swansea City,Away Win,Home Win,Home Win,Home Win,False,False,False
+Aston Villa vs Fulham FC,Home Win,Home Win,Draw,Draw,True,False,False
+West Bromwich Albion vs Man City,Away Win,Home Win,Draw,Away Win,False,False,True
+Arsenal vs Brighton & Hove Albion,Away Win,Home Win,Home Win,Home Win,False,False,False
+Wolverhampton Wanderers vs Queens Park Rangers,Away Win,Home Win,Draw,Draw,False,False,False
+Burnley vs Crystal Palace,Away Win,Home Win,Draw,Away Win,False,False,True
+Middlesbrough FC vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Man City vs AFC Bournemouth,Home Win,Home Win,Home Win,Home Win,True,True,True
+Cardiff City vs West Ham United,Home Win,Home Win,Draw,Draw,True,False,False
+Manchester United vs Ipswich,Home Win,Home Win,Home Win,Home Win,True,True,True
+Wigan Athletic vs Liverpool,Draw,Away Win,Home Win,Away Win,False,False,False
+Swansea City vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Aston Villa vs Hull City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Southampton vs Coventry,Away Win,Home Win,Draw,Home Win,False,False,False
+Tottenham Hotspur vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Bolton Wanderers vs Newcastle United,Away Win,Home Win,Draw,Away Win,False,False,True
+Bolton Wanderers vs Everton,Away Win,Home Win,Draw,Home Win,False,False,False
+AFC Bournemouth vs West Ham United,Draw,Home Win,Draw,Away Win,False,True,False
+Everton vs Southampton,Home Win,Home Win,Draw,Away Win,True,False,False
+Arsenal vs Liverpool,Home Win,Home Win,Draw,Away Win,True,False,False
+Watford FC vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Swansea City vs Watford FC,Draw,Home Win,Draw,Away Win,False,True,False
+Leicester City vs Manchester United,Home Win,Away Win,Home Win,Draw,False,True,False
+Leeds United vs Leicester City,Draw,Home Win,Draw,Home Win,False,True,False
+Man City vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Brighton & Hove Albion vs West Ham United,Draw,Home Win,Draw,Home Win,False,True,False
+Man City vs Tottenham Hotspur,Home Win,Home Win,Draw,Away Win,True,False,False
+Swansea City vs Everton,Away Win,Home Win,Draw,Away Win,False,False,True
+Manchester United vs Fulham FC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Southampton vs Chelsea,Away Win,Home Win,Draw,Away Win,False,False,True
+Man City vs Wolverhampton Wanderers,Home Win,Home Win,Home Win,Home Win,True,True,True
+Leeds United vs Burnley,Home Win,Home Win,Draw,Draw,True,False,False
+Manchester United vs Newcastle United,Home Win,Home Win,Home Win,Away Win,True,True,False
+Stoke City vs Aston Villa,Home Win,Home Win,Draw,Away Win,True,False,False
+Fulham FC vs Sheffield United,Home Win,Home Win,Draw,Home Win,True,False,True
+Manchester United vs Sunderland AFC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Southampton vs Norwich City,Home Win,Home Win,Draw,Draw,True,False,False
+Chelsea vs Arsenal,Away Win,Away Win,Draw,Away Win,True,False,True
+West Ham United vs Blackburn Rovers,Home Win,Home Win,Draw,Away Win,True,False,False
+Blackburn Rovers vs Charlton Athletic,Home Win,Home Win,Draw,Home Win,True,False,True
+Hull City vs Stoke City,Home Win,Home Win,Draw,Draw,True,False,False
+Southampton vs Aston Villa,Away Win,Home Win,Draw,Home Win,False,False,False
+Aston Villa vs Manchester United,Away Win,Away Win,Home Win,Away Win,True,False,True
+West Bromwich Albion vs Arsenal,Away Win,Draw,Draw,Away Win,False,False,True
+Hull City vs Portsmouth FC,Draw,Home Win,Draw,Away Win,False,True,False
+Sunderland AFC vs Everton,Away Win,Away Win,Home Win,Draw,True,False,False
+Sunderland AFC vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Aston Villa vs Middlesbrough FC,Away Win,Home Win,Draw,Home Win,False,False,False
+Norwich City vs Stoke City,Draw,Home Win,Draw,Home Win,False,True,False
+Manchester United vs Fulham FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Fulham FC vs Bolton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Leicester City vs Tottenham Hotspur,Away Win,Home Win,Draw,Away Win,False,False,True
+AFC Bournemouth vs Arsenal,Away Win,Away Win,Home Win,Away Win,True,False,True
+Everton vs Man City,Home Win,Home Win,Draw,Home Win,True,False,True
+Leicester City vs Manchester United,Home Win,Away Win,Draw,Away Win,False,False,False
+AFC Bournemouth vs West Ham United,Draw,Draw,Draw,Draw,True,True,True
+Southampton vs Fulham FC,Draw,Draw,Draw,Draw,True,True,True
+Bolton Wanderers vs Everton,Away Win,Home Win,Draw,Home Win,False,False,False
+Portsmouth FC vs Aston Villa,Home Win,Draw,Draw,Away Win,False,False,False
+Cardiff City vs Manchester United,Away Win,Away Win,Home Win,Away Win,True,False,True
+Wolverhampton Wanderers vs Brighton & Hove Albion,Draw,Home Win,Draw,Away Win,False,True,False
+Man City vs Swansea City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Arsenal vs Southampton,Home Win,Home Win,Home Win,Home Win,True,True,True
+West Ham United vs Arsenal,Draw,Home Win,Draw,Home Win,False,True,False
+Man City vs Blackburn Rovers,Draw,Draw,Draw,Draw,True,True,True
+Crystal Palace vs Stoke City,Home Win,Home Win,Draw,Home Win,True,False,True
+Birmingham City vs Sunderland AFC,Home Win,Home Win,Draw,Draw,True,False,False
+Sunderland AFC vs Everton,Away Win,Home Win,Home Win,Draw,False,False,False
+Everton vs Southampton,Draw,Home Win,Draw,Away Win,False,True,False
+Middlesbrough FC vs Aston Villa,Away Win,Home Win,Draw,Draw,False,False,False
+Nottingham Forest vs West Ham United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Brentford vs Burnley,Home Win,Home Win,Draw,Away Win,True,False,False
+Bolton Wanderers vs Tottenham Hotspur,Home Win,Home Win,Draw,Away Win,True,False,False
+West Ham United vs Everton,Draw,Home Win,Draw,Home Win,False,True,False
+Arsenal vs Fulham FC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Tottenham Hotspur vs Fulham FC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Everton vs Bradford,Home Win,Away Win,Draw,Away Win,False,False,False
+Manchester United vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Charlton Athletic vs Tottenham Hotspur,Home Win,Draw,Draw,Away Win,False,False,False
+Brentford vs Southampton,Home Win,Home Win,Draw,Away Win,True,False,False
+West Bromwich Albion vs Brighton & Hove Albion,Home Win,Home Win,Draw,Home Win,True,False,True
+West Ham United vs Everton,Away Win,Home Win,Draw,Away Win,False,False,True
+Everton vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Wolverhampton Wanderers vs Man City,Draw,Away Win,Home Win,Away Win,False,False,False
+Derby County vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Fulham FC vs Newcastle United,Away Win,Home Win,Draw,Draw,False,False,False
+Swansea City vs West Ham United,Draw,Home Win,Draw,Home Win,False,True,False
+West Ham United vs Everton,Draw,Home Win,Draw,Away Win,False,True,False
+Stoke City vs Manchester United,Draw,Away Win,Home Win,Away Win,False,False,False
+Southampton vs Leicester City,Draw,Home Win,Draw,Away Win,False,True,False
+Arsenal vs Charlton Athletic,Home Win,Home Win,Home Win,Home Win,True,True,True
+Blackburn Rovers vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Man City vs Sheffield United,Draw,Home Win,Draw,Draw,False,True,True
+Stoke City vs Everton,Home Win,Home Win,Draw,Home Win,True,False,True
+West Bromwich Albion vs Newcastle United,Away Win,Home Win,Draw,Away Win,False,False,True
+Everton vs Tottenham Hotspur,Draw,Home Win,Draw,Draw,False,True,True
+Sunderland AFC vs Bolton Wanderers,Draw,Home Win,Draw,Away Win,False,True,False
+Birmingham City vs Newcastle United,Away Win,Home Win,Draw,Away Win,False,False,True
+Hull City vs Crystal Palace,Home Win,Home Win,Draw,Away Win,True,False,False
+Fulham FC vs Swansea City,Away Win,Away Win,Draw,Away Win,True,False,True
+Arsenal vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Swansea City vs West Ham United,Home Win,Home Win,Draw,Draw,True,False,False
+Arsenal vs Stoke City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Hull City vs Man City,Away Win,Away Win,Home Win,Away Win,True,False,True
+Newcastle United vs Arsenal,Away Win,Away Win,Home Win,Away Win,True,False,True
+Chelsea vs Stoke City,Home Win,Home Win,Home Win,Home Win,True,True,True
+Man City vs Bolton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Liverpool vs Everton,Draw,Home Win,Home Win,Home Win,False,False,False
+Sunderland AFC vs West Ham United,Home Win,Home Win,Draw,Draw,True,False,False
+Man City vs Chelsea,Away Win,Away Win,Home Win,Away Win,True,False,True
+Queens Park Rangers vs Everton,Draw,Away Win,Home Win,Away Win,False,False,False
+West Ham United vs Burnley,Home Win,Home Win,Draw,Draw,True,False,False
+Tottenham Hotspur vs Man City,Home Win,Home Win,Draw,Home Win,True,False,True
+Manchester United vs Sunderland AFC,Away Win,Home Win,Home Win,Away Win,False,False,True
+Chelsea vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Arsenal vs West Bromwich Albion,Home Win,Home Win,Home Win,Home Win,True,True,True
+Tottenham Hotspur vs Chelsea,Home Win,Away Win,Home Win,Away Win,False,True,False
+West Ham United vs Blackburn Rovers,Home Win,Home Win,Draw,Away Win,True,False,False
+Crystal Palace vs Swansea City,Home Win,Home Win,Draw,Draw,True,False,False
+Bolton Wanderers vs Leeds United,Away Win,Home Win,Draw,Home Win,False,False,False
+Leicester City vs Everton,Draw,Home Win,Home Win,Home Win,False,False,False
+Crystal Palace vs Charlton Athletic,Away Win,Away Win,Draw,Away Win,True,False,True
+Man City vs Liverpool,Home Win,Home Win,Draw,Draw,True,False,False
+Man City vs Manchester United,Away Win,Home Win,Draw,Home Win,False,False,False
+Chelsea vs Blackburn Rovers,Home Win,Home Win,Home Win,Home Win,True,True,True
+Swansea City vs Queens Park Rangers,Draw,Home Win,Draw,Away Win,False,True,False
+Southampton vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Nottingham Forest vs Arsenal,Home Win,Away Win,Home Win,Away Win,False,True,False
+Portsmouth FC vs Derby County,Home Win,Home Win,Home Win,Home Win,True,True,True
+Tottenham Hotspur vs Middlesbrough FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Burnley vs Swansea City,Away Win,Home Win,Draw,Home Win,False,False,False
+Arsenal vs Newcastle United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Chelsea vs Liverpool,Away Win,Home Win,Draw,Home Win,False,False,False
+Chelsea vs Fulham FC,Draw,Home Win,Home Win,Home Win,False,False,False
+Portsmouth FC vs Manchester United,Away Win,Away Win,Home Win,Draw,True,False,False
+Leicester City vs Man City,Draw,Home Win,Draw,Away Win,False,True,False
+Liverpool vs West Bromwich Albion,Home Win,Home Win,Home Win,Home Win,True,True,True
+Fulham FC vs Wolverhampton Wanderers,Home Win,Home Win,Draw,Away Win,True,False,False
+Newcastle United vs Blackburn Rovers,Home Win,Home Win,Draw,Draw,True,False,False
+West Bromwich Albion vs Newcastle United,Draw,Draw,Draw,Away Win,True,True,False
+AFC Bournemouth vs Chelsea,Draw,Away Win,Home Win,Away Win,False,False,False
+Sunderland AFC vs West Bromwich Albion,Home Win,Home Win,Draw,Home Win,True,False,True
+Southampton vs Chelsea,Away Win,Away Win,Home Win,Away Win,True,False,True
+Blackburn Rovers vs Arsenal,Home Win,Away Win,Home Win,Away Win,False,True,False
+Bolton Wanderers vs West Ham United,Home Win,Home Win,Draw,Home Win,True,False,True
+Everton vs West Bromwich Albion,Away Win,Home Win,Draw,Home Win,False,False,False
+Crystal Palace vs Aston Villa,Home Win,Home Win,Draw,Home Win,True,False,True
+Man City vs Derby County,Draw,Draw,Draw,Home Win,True,True,False
+Sunderland AFC vs Aston Villa,Draw,Away Win,Home Win,Home Win,False,False,False
+Manchester United vs Arsenal,Home Win,Home Win,Draw,Draw,True,False,False
+Southampton vs Stoke City,Draw,Home Win,Draw,Home Win,False,True,False
+Nottingham Forest vs West Ham United,Home Win,Home Win,Draw,Draw,True,False,False
+Newcastle United vs Ipswich,Home Win,Home Win,Home Win,Home Win,True,True,True
+West Ham United vs West Bromwich Albion,Draw,Home Win,Draw,Away Win,False,True,False
+AFC Bournemouth vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Chelsea vs Man City,Home Win,Home Win,Draw,Home Win,True,False,True
+Watford FC vs Wolverhampton Wanderers,Away Win,Draw,Draw,Away Win,False,False,True
+Brighton & Hove Albion vs Man City,Away Win,Away Win,Home Win,Away Win,True,False,True
+West Ham United vs Southampton,Draw,Home Win,Home Win,Home Win,False,False,False
+Charlton Athletic vs Blackburn Rovers,Home Win,Home Win,Draw,Home Win,True,False,True
+Arsenal vs Fulham FC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Reading FC vs Portsmouth FC,Away Win,Home Win,Draw,Home Win,False,False,False
+Nottingham Forest vs Tottenham Hotspur,Away Win,Away Win,Home Win,Away Win,True,False,True
+Blackburn Rovers vs Man City,Away Win,Home Win,Draw,Home Win,False,False,False
+Wigan Athletic vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Man City vs West Ham United,Home Win,Home Win,Draw,Away Win,True,False,False
+Sunderland AFC vs Everton,Away Win,Home Win,Draw,Away Win,False,False,True
+Swansea City vs Aston Villa,Home Win,Home Win,Draw,Home Win,True,False,True
+Tottenham Hotspur vs Sunderland AFC,Home Win,Home Win,Draw,Home Win,True,False,True
+Aston Villa vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+Aston Villa vs Brighton & Hove Albion,Draw,Home Win,Draw,Away Win,False,True,False
+Chelsea vs Sheffield United,Draw,Home Win,Home Win,Home Win,False,False,False
+Everton vs Manchester United,Draw,Away Win,Home Win,Draw,False,False,True
+Queens Park Rangers vs Wigan Athletic,Draw,Away Win,Draw,Away Win,False,True,False
+Swansea City vs Chelsea,Home Win,Home Win,Home Win,Away Win,True,True,False
+Aston Villa vs Tottenham Hotspur,Away Win,Home Win,Draw,Away Win,False,False,True
+Watford FC vs Leicester City,Away Win,Home Win,Draw,Away Win,False,False,True
+Tottenham Hotspur vs Southampton,Home Win,Home Win,Draw,Home Win,True,False,True
+AFC Bournemouth vs Crystal Palace,Draw,Home Win,Draw,Home Win,False,True,False
+West Ham United vs Newcastle United,Draw,Home Win,Draw,Away Win,False,True,False
+Birmingham City vs Liverpool,Draw,Away Win,Home Win,Away Win,False,False,False
+Watford FC vs Chelsea,Away Win,Away Win,Home Win,Draw,True,False,False
+Aston Villa vs Manchester United,Away Win,Away Win,Home Win,Draw,True,False,False
+Arsenal vs Crystal Palace,Draw,Home Win,Home Win,Home Win,False,False,False
+Huddersfield Town vs West Ham United,Draw,Away Win,Draw,Away Win,False,True,False
+Watford FC vs Wolverhampton Wanderers,Away Win,Away Win,Draw,Away Win,True,False,True
+Reading FC vs Wigan Athletic,Away Win,Home Win,Draw,Away Win,False,False,True
+Huddersfield Town vs Southampton,Away Win,Home Win,Draw,Away Win,False,False,True
+Everton vs Norwich City,Home Win,Home Win,Draw,Home Win,True,False,True
+Liverpool vs Arsenal,Away Win,Home Win,Draw,Away Win,False,False,True
+Wigan Athletic vs Blackburn Rovers,Draw,Home Win,Draw,Draw,False,True,True
+Tottenham Hotspur vs Middlesbrough FC,Draw,Home Win,Draw,Away Win,False,True,False
+Crystal Palace vs Burnley,Draw,Home Win,Draw,Away Win,False,True,False
+Swansea City vs Liverpool,Home Win,Home Win,Draw,Away Win,True,False,False
+Brentford vs Fulham FC,Draw,Draw,Draw,Away Win,True,True,False
+Manchester United vs Southampton,Home Win,Home Win,Home Win,Home Win,True,True,True
+Stoke City vs Everton,Home Win,Home Win,Draw,Home Win,True,False,True
+West Bromwich Albion vs Norwich City,Away Win,Home Win,Draw,Home Win,False,False,False
+Liverpool vs Everton,Home Win,Home Win,Home Win,Home Win,True,True,True
+Sunderland AFC vs Chelsea,Away Win,Away Win,Home Win,Away Win,True,False,True
+Man City vs Brentford,Home Win,Home Win,Home Win,Home Win,True,True,True
+Man City vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Crystal Palace vs Manchester United,Draw,Away Win,Home Win,Away Win,False,False,False
+Reading FC vs Bolton Wanderers,Away Win,Away Win,Draw,Draw,True,False,False
+Manchester United vs West Ham United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Everton vs Stoke City,Away Win,Home Win,Draw,Home Win,False,False,False
+Aston Villa vs Stoke City,Draw,Home Win,Draw,Draw,False,True,True
+Tottenham Hotspur vs Blackburn Rovers,Home Win,Home Win,Draw,Away Win,True,False,False
+Arsenal vs Crystal Palace,Draw,Home Win,Home Win,Away Win,False,False,False
+Nottingham Forest vs Wolverhampton Wanderers,Draw,Home Win,Draw,Home Win,False,True,False
+Manchester United vs Southampton,Home Win,Home Win,Draw,Away Win,True,False,False
+Newcastle United vs Fulham FC,Home Win,Home Win,Draw,Away Win,True,False,False
+West Bromwich Albion vs Queens Park Rangers,Home Win,Home Win,Draw,Home Win,True,False,True
+Aston Villa vs Southampton,Home Win,Home Win,Draw,Home Win,True,False,True
+Chelsea vs Manchester United,Draw,Home Win,Draw,Home Win,False,True,False
+Everton vs Huddersfield Town,Home Win,Home Win,Draw,Home Win,True,False,True
+Crystal Palace vs Aston Villa,Home Win,Home Win,Draw,Away Win,True,False,False
+Sunderland AFC vs Crystal Palace,Draw,Home Win,Draw,Away Win,False,True,False
+Southampton vs Manchester United,Away Win,Home Win,Draw,Home Win,False,False,False
+Wolverhampton Wanderers vs Portsmouth FC,Away Win,Home Win,Draw,Draw,False,False,False
+Swansea City vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Manchester United vs West Bromwich Albion,Away Win,Home Win,Home Win,Home Win,False,False,False
+Chelsea vs West Ham United,Home Win,Home Win,Home Win,Home Win,True,True,True
+Manchester United vs West Bromwich Albion,Home Win,Home Win,Home Win,Home Win,True,True,True
+Fulham FC vs Stoke City,Home Win,Home Win,Draw,Away Win,True,False,False
+Southampton vs Man City,Away Win,Home Win,Draw,Draw,False,False,False
+Fulham FC vs Huddersfield Town,Home Win,Home Win,Draw,Away Win,True,False,False
+Portsmouth FC vs Middlesbrough FC,Home Win,Draw,Draw,Away Win,False,False,False
+AFC Bournemouth vs Watford FC,Away Win,Away Win,Draw,Away Win,True,False,True
+Chelsea vs Man City,Home Win,Home Win,Draw,Home Win,True,False,True
+Tottenham Hotspur vs Queens Park Rangers,Home Win,Home Win,Home Win,Home Win,True,True,True
+Blackburn Rovers vs Newcastle United,Draw,Home Win,Draw,Home Win,False,True,False
+Cardiff City vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
+Everton vs Newcastle United,Home Win,Home Win,Draw,Away Win,True,False,False
+Leicester City vs Aston Villa,Home Win,Home Win,Home Win,Away Win,True,True,False
+Norwich City vs Arsenal,Home Win,Away Win,Home Win,Away Win,False,True,False
+Crystal Palace vs Leicester City,Away Win,Away Win,Draw,Away Win,True,False,True
+Arsenal vs Man City,Home Win,Home Win,Draw,Away Win,True,False,False
+Derby County vs Chelsea,Draw,Away Win,Home Win,Away Win,False,False,False
+Wigan Athletic vs Arsenal,Away Win,Away Win,Home Win,Away Win,True,False,True
+Aston Villa vs Leeds United,Away Win,Away Win,Draw,Away Win,True,False,True
+Luton vs Brentford,Away Win,Away Win,Draw,Away Win,True,False,True
+Everton vs Manchester United,Away Win,Home Win,Draw,Away Win,False,False,True
+Chelsea vs Sunderland AFC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Blackburn Rovers vs Arsenal,Away Win,Away Win,Home Win,Away Win,True,False,True
+Sunderland AFC vs West Ham United,Away Win,Away Win,Draw,Away Win,True,False,True
+Watford FC vs Aston Villa,Draw,Home Win,Draw,Home Win,False,True,False
+Arsenal vs Tottenham Hotspur,Home Win,Home Win,Home Win,Home Win,True,True,True
+Liverpool vs Manchester United,Home Win,Home Win,Home Win,Draw,True,True,False
+Wolverhampton Wanderers vs Aston Villa,Away Win,Draw,Draw,Away Win,False,False,True
+Crystal Palace vs Arsenal,Home Win,Home Win,Draw,Away Win,True,False,False
+Everton vs Fulham FC,Home Win,Home Win,Draw,Home Win,True,False,True
+Liverpool vs Everton,Draw,Home Win,Draw,Draw,False,True,True
+Fulham FC vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Queens Park Rangers vs Stoke City,Away Win,Home Win,Draw,Home Win,False,False,False
+Everton vs Leicester City,Draw,Home Win,Draw,Home Win,False,True,False
+West Ham United vs Chelsea,Home Win,Home Win,Home Win,Away Win,True,True,False
+Sunderland AFC vs Man City,Home Win,Home Win,Draw,Away Win,True,False,False
+Bolton Wanderers vs Fulham FC,Draw,Draw,Draw,Home Win,True,True,False
+West Ham United vs Man City,Draw,Away Win,Home Win,Away Win,False,False,False
+Arsenal vs Brighton & Hove Albion,Draw,Home Win,Home Win,Home Win,False,False,False
+Tottenham Hotspur vs Newcastle United,Home Win,Home Win,Draw,Home Win,True,False,True
+Arsenal vs Sunderland AFC,Home Win,Home Win,Home Win,Home Win,True,True,True
+West Bromwich Albion vs Stoke City,Away Win,Home Win,Draw,Draw,False,False,False
+Watford FC vs Liverpool,Home Win,Home Win,Draw,Away Win,True,False,False
+Aston Villa vs Norwich City,Home Win,Home Win,Draw,Home Win,True,False,True
+Manchester United vs Sheffield United,Away Win,Home Win,Home Win,Home Win,False,False,False
+Chelsea vs Manchester United,Draw,Home Win,Draw,Home Win,False,True,False
+West Ham United vs Chelsea,Home Win,Home Win,Home Win,Home Win,True,True,True
+Wolverhampton Wanderers vs Manchester United,Away Win,Away Win,Home Win,Away Win,True,False,True
+Brighton & Hove Albion vs Southampton,Draw,Home Win,Home Win,Home Win,False,False,False
+Nottingham Forest vs Man City,Draw,Away Win,Home Win,Away Win,False,False,False
+Aston Villa vs Stoke City,Away Win,Home Win,Draw,Home Win,False,False,False
+Bolton Wanderers vs Liverpool,Home Win,Home Win,Draw,Away Win,True,False,False
+Manchester United vs Middlesbrough FC,Home Win,Home Win,Home Win,Home Win,True,True,True
+Sunderland AFC vs Arsenal,Draw,Home Win,Draw,Away Win,False,True,False
+Sunderland AFC vs Queens Park Rangers,Home Win,Away Win,Draw,Away Win,False,False,False
+Bolton Wanderers vs Liverpool,Away Win,Away Win,Home Win,Home Win,True,False,False
+AFC Bournemouth vs Liverpool,Away Win,Away Win,Home Win,Away Win,True,False,True
